@@ -32,12 +32,12 @@ class Explore:
         return self._filter(inspect.isclass)
 
     def get_functions(self) -> list[str]:
-        return self._filter(inspect.isfunction)
+        return self._filter(inspect.isroutine)
 
     # The module's official public names, if it defines __all__
-    def get_declared_api(self) -> list[str] | None:
+    def get_declared_apis(self) -> list[str] | None:
         return getattr(self.target, "__all__", None)
-    
+
     def print_all_names(self):
         self._print_section("All names", self.get_all_names())
 
@@ -50,7 +50,7 @@ class Explore:
     def print_functions(self):
         self._print_section("All function names", self.get_functions())
 
-    def print_all_api(self):
+    def print_declared_apis(self):
         api = self.get_declared_api()
         if api is None:
             print("\nThis module does not define __all__\n")

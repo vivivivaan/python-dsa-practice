@@ -1,5 +1,6 @@
+import sklearn as sk
+import sklearn.cluster as c
 import sklearn.datasets as d
 from module import Explore
-import sklearn as sk
 
-Explore(sk).print_all_api()
+Explore(d).print_functions()
