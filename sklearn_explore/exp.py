@@ -1,10 +1,10 @@
-import sklearn.ensemble as fe
+import sklearn.datasets as d
 from module import Explore
 
-fe_ = Explore(fe)
+d_ = Explore(d)
 
-fe_.print_all_names()
-fe_.print_public_names()
-fe_.print_classes()
-fe_.print_functions()
-fe_.print_declared_apis()
+d_.print_all_names()
+d_.print_public_names()
+d_.print_classes()
+d_.print_functions()
+d_.print_declared_apis()
