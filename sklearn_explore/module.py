@@ -51,7 +51,7 @@ class Explore:
         self._print_section("All function names", self.get_functions())
 
     def print_declared_apis(self):
-        api = self.get_declared_api()
+        api = self.get_declared_apis()
         if api is None:
             print("\nThis module does not define __all__\n")
         else:

@@ -1,6 +1,10 @@
-import sklearn as sk
-import sklearn.cluster as c
-import sklearn.datasets as d
+import sklearn.ensemble._bootstrap as fe
 from module import Explore
 
-Explore(d).print_functions()
+fe_ = Explore(fe)
+
+fe_.print_all_names()
+fe_.print_public_names()
+fe_.print_classes()
+fe_.print_functions()
+fe_.print_declared_apis()
