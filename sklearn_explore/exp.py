@@ -1,4 +1,4 @@
-import sklearn.ensemble._bootstrap as fe
+import sklearn.ensemble as fe
 from module import Explore
 
 fe_ = Explore(fe)
